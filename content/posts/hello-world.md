@@ -6,4 +6,3 @@ tags: ["welcome"]
 draft: false
 ---
 Hello world! Just start my first blog.
-

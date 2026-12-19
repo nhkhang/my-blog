@@ -1,5 +1,10 @@
 <%*
-const title = (await tp.system.prompt("Post title")) || tp.file.title;
+let title = ((await tp.system.prompt("Post title")) || tp.file.title).trim();
+// Input with no spaces is treated as a slug: "what-to-write" becomes "what to write".
+if (!/\s/.test(title)) {
+  title = title.replace(/[-_]+/g, " ").trim();
+}
+title = title.charAt(0).toUpperCase() + title.slice(1);
 // Vietnamese diacritics are stripped so the URL slug stays ASCII.
 const slug = title
   .toLowerCase()
