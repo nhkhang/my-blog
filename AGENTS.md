@@ -14,7 +14,7 @@ Pushes to `main` deploy to GitHub Pages at https://klaynguyen.com via `.github/w
 
 - `content/posts/`: blog posts, one flat `<slug>.md` file each.
 - `content/projects/`: portfolio entries, one `<slug>/index.md` bundle each.
-- `config/_default/`: all site config. The root `config.toml` is unused.
+- `config/_default/`: all site config.
 - `themes/blowfish/`: git submodule. Do not edit it; override in `layouts/` or `assets/` instead.
 - `public/` and `resources/`: build output, gitignored.
 
