@@ -3,6 +3,6 @@
   "newLinkFormat": "relative",
   "attachmentFolderPath": "./",
   "alwaysUpdateLinks": true,
-  "vimMode": true,
-  "showLineNumber": true
+  "vimMode": false,
+  "showLineNumber": false
 }

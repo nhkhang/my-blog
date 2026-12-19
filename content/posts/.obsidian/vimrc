@@ -1,0 +1,18 @@
+let mapleader = "<Space>"
+set clipboard=unnamed
+
+nmap j gj
+nmap k gk
+
+exmap palette obcommand command-palette:open
+nmap <leader>p :palette<CR>
+nmap <leader>e :explorer<CR>
+
+exmap wh obcommand editor:focus-left
+nmap <C-h> :wh<CR>
+exmap wl obcommand editor:focus-right
+nmap <C-l> :wl<CR>
+exmap wk obcommand editor:focus-top
+nmap <C-k> :wk<CR>
+exmap wj obcommand editor:focus-bottom
+nmap <C-j> :wj<CR>
