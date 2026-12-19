@@ -17,3 +17,5 @@ Thumbs.db
 
 # Hugo server lock file
 .hugo_build.lock
+# Obsidian per-device UI state
+content/posts/.obsidian/workspace*.json

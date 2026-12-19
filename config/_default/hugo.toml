@@ -16,6 +16,9 @@ buildFuture = false
 
 enableEmoji = true
 
+# Obsidian vault files inside content/posts
+ignoreFiles = ["/_templates/", "/\\.obsidian/"]
+
 # googleAnalytics = "G-XXXXXXXXX"
 
 [pagination]
