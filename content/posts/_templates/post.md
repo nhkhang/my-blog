@@ -8,8 +8,7 @@ const slug = title
   .replace(/đ/g, "d")
   .replace(/[^a-z0-9]+/g, "-")
   .replace(/^-+|-+$/g, "");
-// Page bundle (slug/index.md): pasted images land next to the post and Hugo serves them.
-await tp.file.move("/" + slug + "/index");
+await tp.file.move("/" + slug);
 -%>
 ---
 title: "<% title.replace(/"/g, '\\"') %>"
